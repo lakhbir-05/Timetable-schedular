@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e40af" />
+    <title>Timely — Smart Timetable Maker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#dashboard" aria-label="Timely home"><span class="brand-mark">T</span><span>timely</span></a>
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-link active" data-page="dashboard"><span>⌂</span>Dashboard</button>
+          <button class="nav-link" data-page="timetable"><span>▦</span>Timetable</button>
+          <p class="nav-label">Manage</p>
+          <button class="nav-link" data-page="classes"><span>◫</span>Classes</button>
+          <button class="nav-link" data-page="teachers"><span>♙</span>Teachers</button>
+          <button class="nav-link" data-page="subjects"><span>◈</span>Subjects</button>
+          <button class="nav-link" data-page="rooms"><span>▤</span>Rooms</button>
+          <p class="nav-label">Workspace</p>
+          <button class="nav-link" data-page="settings"><span>⚙</span>Settings</button>
+        </nav>
+        <div class="sidebar-bottom"><div class="avatar">AD</div><div><strong>Administrator</strong><small>Academic office</small></div></div>
+      </aside>
+      <main class="main">
+        <header class="topbar"><button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button><div><p class="eyebrow">ACADEMIC PLANNER</p><h1 id="pageTitle">Good morning, Admin</h1></div><div class="top-actions"><button class="icon-button" id="resetButton" title="Reset demo data">↻</button><button class="primary-button" id="quickAdd">＋ Quick add</button></div></header>
+        <div class="content" id="app"></div>
+      </main>
+    </div>
+    <div class="modal-backdrop hidden" id="modalBackdrop" role="presentation"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><h2 id="modalTitle">Add item</h2><button class="close-modal" aria-label="Close">×</button></div><form id="modalForm"></form></section></div>
+    <div class="toast hidden" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
